@@ -1,0 +1,100 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #ffd1dc;
+  }
+  
+  /* HEADER */
+  header {
+    background: #ff4d88;
+    color: white;
+    text-align: center;
+    padding: 25px;
+  }
+  
+  /* PRODUCTS */
+  .products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  
+  .card {
+    background: white;
+    width: 230px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .card button {
+    background: #ff4d88;
+    color: white;
+    border: none;
+    padding: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .card button:hover {
+    background: #e6005c;
+  }
+  
+  /* CART */
+  #cart {
+    position: fixed;
+    right: 20px;
+    top: 100px;
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  }
+  
+  /* CHECKOUT */
+  #checkout {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+    width: 300px;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  #checkout input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  /* CONTACT */
+  .contact {
+    margin-top: 10px;
+    font-size: 14px;
+  }

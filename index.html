@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Frank's Furniture</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <h1>🪑 Frank's Furniture</h1>
+  <p>Modern Kenyan Furniture • Quality & Comfort</p>
+  <p>🚚 Delivery within Nairobi & Kenya</p>
+</header>
+
+<section class="products">
+
+  <!-- MODERN SOFA (KENYAN STYLE) -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+    <h3>Modern L-Shaped Sofa</h3>
+    <p>KSh 18,000</p>
+    <button onclick="addToCart('Modern L-Shaped Sofa', 18000)">Add to Cart</button>
+  </div>
+
+  <!-- RECLINER SOFA -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed">
+    <h3>Luxury Recliner Sofa</h3>
+    <p>KSh 22,000</p>
+    <button onclick="addToCart('Luxury Recliner Sofa', 22000)">Add to Cart</button>
+  </div>
+
+  <!-- CHESTER BED -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+    <h3>Chesterfield Bed</h3>
+    <p>KSh 25,000</p>
+    <button onclick="addToCart('Chesterfield Bed', 25000)">Add to Cart</button>
+  </div>
+
+  <!-- DINING SET -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36">
+    <h3>Dining Table Set</h3>
+    <p>KSh 15,000</p>
+    <button onclick="addToCart('Dining Table Set', 15000)">Add to Cart</button>
+  </div>
+
+</section>
+
+<!-- CART -->
+<div id="cart">
+  <h2>🛒 Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <h3>Total: KSh <span id="total">0</span></h3>
+
+  <button onclick="checkout()">Checkout</button>
+</div>
+
+<!-- CHECKOUT -->
+<div id="checkout" class="hidden">
+  <h2>Checkout</h2>
+
+  <input id="name" placeholder="Your Name">
+  <input id="phone" placeholder="Phone Number">
+  <input id="location" placeholder="Location (Kenya)">
+
+  <button onclick="placeOrder()">Place Order</button>
+
+  <div class="contact">
+    <p>📞 +254796480582</p>
+    <p>📧 mainafrancis29487@gmail.com</p>
+  </div>
+</div>
+
+</body>
+</html>
